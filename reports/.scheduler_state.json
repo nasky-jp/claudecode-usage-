@@ -1,7 +1,7 @@
 {
   "scorecard": {
-    "last_run_date": "2026-11-28",
-    "last_run_at": "2026-11-28 02:34:39",
+    "last_run_date": "2026-12-01",
+    "last_run_at": "2026-12-01 05:25:40",
     "trigger": "github-actions",
     "status": "ok",
     "detail": ""

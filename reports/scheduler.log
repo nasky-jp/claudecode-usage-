@@ -544,3 +544,6 @@
 [2026-11-28 06:51:21] night: skipped (APIキー未設定)
 [2026-11-28 17:31:27] weekly: skipped (APIキー未設定)
 [2026-11-30 12:58:29] morning: skipped (APIキー未設定)
+[2026-12-01 05:25:40] scorecard: 開始 (github-actions)
+[2026-12-01 05:25:41] scorecard: 完了
+  | 採点待ちのレポートはありません。
