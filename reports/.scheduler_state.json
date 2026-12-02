@@ -7,8 +7,8 @@
     "detail": ""
   },
   "morning": {
-    "last_run_date": "2026-12-01",
-    "last_run_at": "2026-12-01 20:31:20",
+    "last_run_date": "2026-12-03",
+    "last_run_at": "2026-12-03 03:00:43",
     "trigger": "github-actions",
     "status": "skipped",
     "detail": "ANTHROPIC_API_KEY未設定のためスキップ"
