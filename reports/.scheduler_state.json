@@ -14,8 +14,8 @@
     "detail": "ANTHROPIC_API_KEY未設定のためスキップ"
   },
   "night": {
-    "last_run_date": "2026-12-19",
-    "last_run_at": "2026-12-19 03:00:15",
+    "last_run_date": "2026-12-22",
+    "last_run_at": "2026-12-22 06:32:42",
     "trigger": "github-actions",
     "status": "skipped",
     "detail": "ANTHROPIC_API_KEY未設定のためスキップ"
